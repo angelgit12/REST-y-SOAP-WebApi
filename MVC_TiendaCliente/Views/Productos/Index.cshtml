@@ -1,0 +1,62 @@
+@model List<Mvc_TiendaCliente.Models.Producto>
+
+<h2 class="text-center text-primary mb-4">Lista de Productos</h2>
+
+<!-- Botón para agregar un nuevo producto -->
+<div class="text-end mb-3">
+    <a asp-action="Create" class="btn btn-success">
+         Agregar Producto
+    </a>
+    <button class="btn btn-outline-primary" onclick="location.reload();">
+         Refrescar
+    </button>
+</div>
+
+<table class="table table-striped table-hover shadow-sm rounded">
+    <thead class="table-dark">
+        <tr>
+            <th scope="col">#ID</th>
+            <th scope="col">Nombre</th>
+            <th scope="col">Descripción</th>
+            <th scope="col">Precio</th>
+            <th scope="col">Stock</th>
+            <th scope="col">Categoría</th>
+            <th scope="col">Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var p in Model)
+        {
+            <tr>
+                <td>@p.IdProducto</td>
+                <td class="fw-bold">@p.Nombre</td>
+                <td>@p.Descripcion</td>
+                <td class="text-success">S/. @p.Precio</td>
+                <td>
+                    @if (p.Stock > 10)
+                    {
+                        <span class="badge bg-success">@p.Stock</span>
+                    }
+                    else if (p.Stock > 0)
+                    {
+                        <span class="badge bg-warning text-dark">@p.Stock</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-danger">Agotado</span>
+                    }
+                </td>
+                <td>@p.Categoria</td>
+                <td>
+                    <!-- Botones de acción -->
+                    <a asp-action="Edit" asp-route-id="@p.IdProducto" class="btn btn-sm btn-warning">
+                         Editar
+                    </a>
+                    <a asp-action="Delete" asp-route-id="@p.IdProducto" class="btn btn-sm btn-danger">
+                         Eliminar
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

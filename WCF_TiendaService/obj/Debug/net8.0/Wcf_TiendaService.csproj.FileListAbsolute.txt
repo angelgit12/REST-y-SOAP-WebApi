@@ -1,0 +1,6 @@
+C:\Users\ANGEL\Desktop\TiendaOnline\Wcf_TiendaService\obj\Debug\net8.0\Wcf_TiendaService.csproj.AssemblyReference.cache
+C:\Users\ANGEL\Desktop\TiendaOnline\Wcf_TiendaService\obj\Debug\net8.0\Wcf_TiendaService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ANGEL\Desktop\TiendaOnline\Wcf_TiendaService\obj\Debug\net8.0\Wcf_TiendaService.AssemblyInfoInputs.cache
+C:\Users\ANGEL\Desktop\TiendaOnline\Wcf_TiendaService\obj\Debug\net8.0\Wcf_TiendaService.AssemblyInfo.cs
+C:\Users\ANGEL\Desktop\TiendaOnline\Wcf_TiendaService\obj\Debug\net8.0\Wcf_TiendaService.csproj.CoreCompileInputs.cache
+C:\Users\ANGEL\Desktop\TiendaOnline\Wcf_TiendaService\obj\Debug\net8.0\Wcf_TiendaService.MvcApplicationPartsAssemblyInfo.cache
